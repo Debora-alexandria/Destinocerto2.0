@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venda Conosco - Destino Certo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+              <img src="Captura de tela 2026-05-08 065849.png" alt="Destino Certo" style="width: 60px; height: auto; vertical-align: middle; margin-right: 20p;"> DESTINO CERTO
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="guia.html">Guia de Descarte</a></li>
+                    <li><a href="ecommerce.html">E-commerce</a></li>
+                    <li><a href="vender.html" class="active">Venda Conosco</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container seller-container">
+        <div class="seller-header">
+            <h1>Torne-se um Artesão Destino Certo</h1>
+            <p>Transforme sua criatividade em renda extra enquanto ajuda o planeta!</p>
+        </div>
+
+        <div class="seller-benefits">
+            <div class="benefit-card">
+                <i class="fas fa-percentage"></i>
+                <h3>Comissão Justa</h3>
+                <p>Você fica com 85% do valor da venda</p>
+            </div>
+            <div class="benefit-card">
+                <i class="fas fa-bullhorn"></i>
+                <h3>Divulgação</h3>
+                <p>Seus produtos alcançam milhares de clientes</p>
+            </div>
+            <div class="benefit-card">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Suporte Logístico</h3>
+                <p>Ajudamos com dicas de embalagem e envio</p>
+            </div>
+            <div class="benefit-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Capacitação</h3>
+                <p>Acesso a tutoriais e cursos de artesanato</p>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <div class="form-box">
+                <h2><i class="fas fa-plus-circle"></i> Cadastre seu Produto</h2>
+                <p>Preencha o formulário abaixo para enviar seu produto para avaliação</p>
+
+                <form id="product-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="productName">Nome do Produto *</label>
+                            <input type="text" id="productName" name="productName" required placeholder="Ex: Vaso Decorativo com Garrafa PET">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="productPrice">Preço (R$) *</label>
+                            <input type="number" id="productPrice" name="productPrice" step="0.01" min="0.01" required placeholder="Ex: 45.00">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="productCategory">Categoria *</label>
+                            <select id="productCategory" name="productCategory" required>
+                                <option value="">Selecione...</option>
+                                <option value="decoracao">Decoração</option>
+                                <option value="utilidades">Utilidades Domésticas</option>
+                                <option value="acessorios">Acessórios</option>
+                                <option value="brinquedos">Brinquedos</option>
+                                <option value="outros">Outros</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="productMaterial">Material Principal *</label>
+                            <select id="productMaterial" name="productMaterial" required>
+                                <option value="">Selecione...</option>
+                                <option value="plastico">Plástico Reciclado</option>
+                                <option value="papel">Papel/Papelão</option>
+                                <option value="vidro">Vidro</option>
+                                <option value="metal">Metal</option>
+                                <option value="texto">Tecido</option>
+                                <option value="misto">Misto</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productDescription">Descrição Detalhada *</label>
+                        <textarea id="productDescription" name="productDescription" rows="4" required placeholder="Descreva o produto, materiais utilizados, dimensões, técnicas aplicadas, etc."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productImages">Fotos do Produto *</label>
+                        <div class="file-upload">
+                            <input type="file" id="productImages" name="productImages" multiple accept="image/*" required>
+                            <p><i class="fas fa-cloud-upload-alt"></i> Arraste as fotos aqui ou clique para selecionar</p>
+                            <small>Mínimo de 3 fotos. Formatos: JPG, PNG (máx. 5MB cada)</small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="stockQuantity">Quantidade em Estoque *</label>
+                        <input type="number" id="stockQuantity" name="stockQuantity" min="1" required placeholder="Ex: 10">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productionTime">Tempo de Produção (dias)</label>
+                        <input type="number" id="productionTime" name="productionTime" min="1" value="3" placeholder="Ex: 3">
+                    </div>
+
+                    <div class="seller-info">
+                        <h3>Informações do Artesão</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="sellerName">Nome Completo *</label>
+                                <input type="text" id="sellerName" name="sellerName" required placeholder="Seu nome">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="sellerEmail">E-mail *</label>
+                                <input type="email" id="sellerEmail" name="sellerEmail" required placeholder="seuemail@exemplo.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="sellerPhone">Telefone/WhatsApp *</label>
+                                <input type="tel" id="sellerPhone" name="sellerPhone" required placeholder="(00) 00000-0000">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="sellerCity">Cidade/Estado *</label>
+                                <input type="text" id="sellerCity" name="sellerCity" required placeholder="Ex: São Paulo/SP">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" required>
+                            <span>Declaro que os materiais utilizados são reciclados/reutilizados e concordo com os <a href="#">termos de uso</a> da plataforma</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-large">
+                        <i class="fas fa-paper-plane"></i> Enviar para Avaliação
+                    </button>
+                </form>
+
+                <div id="form-message" class="success-message" style="display: none;">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Produto Enviado com Sucesso!</h3>
+                    <p>Nossa equipe irá avaliar seu produto em até 3 dias úteis. Você receberá uma resposta no e-mail cadastrado.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p class="copyright">&copy; 2026 Destino Certo. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

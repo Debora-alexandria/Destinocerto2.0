@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Shop - Destino Certo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="Captura de tela 2026-05-08 065849.png" alt="Destino Certo" style="width: 60px; height: auto; vertical-align: middle; margin-right: 20p;"> DESTINO CERTO
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="guia.html">Guia de Descarte</a></li>
+                    <li><a href="ecommerce.html" class="active">E-commerce</a></li>
+                    <li><a href="vender.html">Venda Conosco</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container shop-layout">
+        <aside class="filters">
+            <h3><i class="fas fa-filter"></i> Categorias</h3>
+            <ul class="filter-list">
+                <li><a href="#" class="active" onclick="filterProducts('all')">Todos</a></li>
+                <li><a href="#" onclick="filterProducts('decoracao')">Decoração</a></li>
+                <li><a href="#" onclick="filterProducts('utilidades')">Utilidades</a></li>
+                <li><a href="#" onclick="filterProducts('acessorios')">Acessórios</a></li>
+                <li><a href="#" onclick="filterProducts('brinquedos')">Brinquedos</a></li>
+            </ul>
+
+            <h3><i class="fas fa-tags"></i> Preço</h3>
+            <div class="price-filter">
+                <input type="range" min="0" max="500" value="500" id="price-range">
+                <p>Até R$ <span id="price-value">500</span></p>
+            </div>
+
+            <h3><i class="fas fa-leaf"></i> Material</h3>
+            <ul class="material-filter">
+                <li><label><input type="checkbox" value="plastico"> Plástico Reciclado</label></li>
+                <li><label><input type="checkbox" value="papel"> Papel/Papelão</label></li>
+                <li><label><input type="checkbox" value="vidro"> Vidro</label></li>
+                <li><label><input type="checkbox" value="metal"> Metal</label></li>
+                <li><label><input type="checkbox" value="texto"> Tecido</label></li>
+            </ul>
+        </aside>
+
+        <section class="shop-content">
+            <div class="shop-header">
+                <h1>E-commerce</h1>
+                <p>Produtos artesanais feitos com materiais reciclados</p>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+                <!-- Produtos serão inseridos via JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+            <h2>Seu Carrinho</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: R$ <span id="cart-total-value">0.00</span></h3>
+                <p class="eco-message"><i class="fas fa-leaf"></i> Cada compra ajuda o meio ambiente!</p>
+                <button class="btn-primary" onclick="checkout()">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p class="copyright">&copy; 2026 Destino Certo. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

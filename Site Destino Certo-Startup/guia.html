@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Descarte - Destino Certo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="Captura de tela 2026-05-08 065849.png" alt="Destino Certo" style="width: 60px; height: auto; vertical-align: middle; margin-right: 20px;"> DESTINO CERTO
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="guia.html" class="active">Guia de Descarte</a></li>
+                    <li><a href="ecommerce.html">E-commerce</a></li>
+                    <li><a href="vender.html">Venda Conosco</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container guide-container">
+        <h1>Guia de Descarte Correto</h1>
+        <p class="guide-intro">Aprenda a separar seus resíduos de forma correta e contribua para um futuro mais sustentável</p>
+
+        <div class="waste-categories">
+            <div class="waste-card organic">
+                <div class="waste-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Orgânico</h3>
+                <div class="waste-color organic-color"></div>
+                <ul>
+                    <li>Restos de comida</li>
+                    <li>Cascas de frutas e legumes</li>
+                    <li>Borras de café</li>
+                    <li>Cascas de ovos</li>
+                    <li>Folhas e podas de jardim</li>
+                </ul>
+                <p class="destination"><strong>Destino:</strong> Compostagem ou aterro sanitário</p>
+            </div>
+
+            <div class="waste-card recyclable">
+                <div class="waste-icon">
+                    <i class="fas fa-recycle"></i>
+                </div>
+                <h3>Reciclável</h3>
+                <div class="waste-color recyclable-color"></div>
+                <ul>
+                    <li>Papel e papelão</li>
+                    <li>Plásticos (limpos)</li>
+                    <li>Vidro</li>
+                    <li>Metal (latas, alumínio)</li>
+                    <li>Embalagens longa vida</li>
+                </ul>
+                <p class="destination"><strong>Destino:</strong> Coleta seletiva ou pontos de entrega</p>
+            </div>
+
+            <div class="waste-card hazardous">
+                <div class="waste-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h3>Perigoso</h3>
+                <div class="waste-color hazardous-color"></div>
+                <ul>
+                    <li>Pilhas e baterias</li>
+                    <li>Lâmpadas fluorescentes</li>
+                    <li>Medicamentos vencidos</li>
+                    <li>Produtos químicos</li>
+                    <li>Óleo de cozinha usado</li>
+                </ul>
+                <p class="destination"><strong>Destino:</strong> Pontos de coleta especializados</p>
+            </div>
+
+            <div class="waste-card non-recyclable">
+                <div class="waste-icon">
+                    <i class="fas fa-trash"></i>
+                </div>
+                <h3>Não Reciclável</h3>
+                <div class="waste-color non-recyclable-color"></div>
+                <ul>
+                    <li>Papel higiênico</li>
+                    <li>Fraldas descartáveis</li>
+                    <li>Guardanapos sujos</li>
+                    <li>Adesivos</li>
+                    <li>Esponjas de aço</li>
+                </ul>
+                <p class="destination"><strong>Destino:</strong> Aterro sanitário</p>
+            </div>
+        </div>
+
+        <section class="tips-section">
+            <h2>Dicas Importantes</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <i class="fas fa-tint"></i>
+                    <h3>Lave as Embalagens</h3>
+                    <p>Antes de descartar plásticos, vidros e metais, lave-os para evitar contaminação</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-compress-arrows-alt"></i>
+                    <h3>Reduza o Volume</h3>
+                    <p>Amasse garrafas PET e caixas de papelão para ocupar menos espaço</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-separate"></i>
+                    <h3>Separe Corretamente</h3>
+                    <p>Não misture resíduos orgânicos com recicláveis</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Doe Materiais</h3>
+                    <p>Materiais limpos podem ser doados para artesãos e escolas</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="copyright">&copy; 2026 Destino Certo. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
